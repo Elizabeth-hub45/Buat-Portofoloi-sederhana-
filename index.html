@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Elizabeth Stevianda Parhusip</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section class="home">
+        <div class="home-content">
+            <!-- Text Left -->
+            <div class="home-text">
+                <h3>Hello, it's Me</h3>
+                <h1>Elizabeth Stevianda Parhusip</h1>
+                <h3>And I'm a <span class="text"></span></h3>
+                <p>I'm a Web Designer who is constantly growing and passionate about creating attractive, 
+                  responsive, and user-friendly websites. I love turning ideas into creative digital works through stunning designs, clean code, and seamless user experiences.</p>
+                <div class="home-sci">
+                 <a href="https://www.facebook.com/elizabeth.stevianda" target="_blank">
+                    <i class='bx bxl-facebook'></i>
+                </a>
+                <a href="https://www.instagram.com/elizabetstevianda" target="_blank">
+                     <i class='bx bxl-instagram'></i>
+                </a>
+                 <a href="https://wa.me/6281364068035" target="_blank">
+                    <i class='bx bxl-whatsapp'></i>
+                </a>
+                <a href="https://www.tiktok.com/@elizabethsteviand" target="_blank">
+                  <i class='bx bxl-tiktok'></i>
+                </a>
+                </div>
+
+                <a href="#" class="btn-box"> More About Me</a>
+            </div>
+        
+            <!-- Image Right -->
+            <div class="profile-photo">
+                <img src="img/foto.jpg" alt="Elizabeth Stevianda Parhusip">
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+  <div class="about-content">
+    <h2>Tentang Saya</h2>
+    <p>
+      Halo! Saya Elizabeth Stevianda Parhusip, seorang mahasiswa Teknik Informatika yang sedang fokus mendalami pengembangan web. Saya memiliki semangat belajar tinggi dalam membangun website yang menarik, fungsional, dan responsif.
+    </p>
+    <p>
+      Saya terbiasa menggunakan HTML, CSS, dan JavaScript untuk membuat antarmuka yang user-friendly. Saat ini, saya juga sedang belajar framework seperti Bootstrap dan Laravel. Tujuan saya adalah menjadi Full-Stack Developer yang mampu mengelola frontend dan backend secara profesional.
+    </p>
+    <a href="#portfolio" class="btn">Lihat Proyek Saya</a>
+  </div>
+  <div class="about-photo">
+    <img src="img/foto.jpg" alt="Foto About" />
+  </div>
+</section>
+<section class="skills" id="skills">
+  <div class="skills-content">
+    <h2>Keahlian Saya</h2>
+    <div class="skill-list">
+      <div class="skill">
+        <h3>HTML</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 90%">90%</div>
+        </div>
+      </div>
+      <div class="skill">
+        <h3>CSS</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 85%">85%</div>
+        </div>
+      </div>
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 70%">70%</div>
+        </div>
+      </div>
+      <div class="skill">
+        <h3>PHP</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 65%">65%</div>
+        </div>
+      </div>
+      <div class="skill">
+        <h3>MySQL</h3>
+        <div class="progress-bar">
+          <div class="progress" style="width: 75%">75%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="portfolio" id="portfolio">
+  <div class="portfolio-content">
+    <h2>Portofolio</h2>
+    <div class="portfolio-grid">
+  <div class="portfolio-item">
+    <a href="http://penjualan-mobil.kesug.com/admin/login-admin.php" target="_blank">
+      <img src="img/1.jpg" alt="Proyek 1">
+      <div class="portfolio-info">
+        <h3>Website Penjualan Mobil</h3>
+        <p>Aplikasi website untuk showroom mobil berbasis PHP dan MySQL.</p>
+      </div>
+    </a>
+  </div>
+   <div class="portfolio-item">
+    <a href="file:///D:/portofolo%20elizabeth/index.html#home" target="_blank">
+      <img src="img/2.jpg" alt="Proyek 3">
+      <div class="portfolio-info">
+        <h3>Website Portofolio Pribadi</h3>
+        <p>Portofolio pribadi menggunakan HTML, CSS, dan JavaScript.</p>
+      </div>
+    </a>
+  </div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <h2 class="heading">Contact <span>Me!</span></h2>
+
+  <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+    <div class="input-box">
+      <input type="text" placeholder="Full Name" name="name" required>
+      <input type="email" placeholder="Email Address" name="email" required>
+    </div>
+    <div class="input-box">
+      <input type="tel" placeholder="Mobile Number" name="phone">
+      <input type="text" placeholder="Email Subject" name="subject" required>
+    </div>
+    <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+    <input type="submit" value="Send Message" class="btn">
+  </form>
+</section>
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
